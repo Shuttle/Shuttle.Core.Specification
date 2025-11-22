@@ -1,19 +1,11 @@
-﻿using System;
-using System.Threading.Tasks;
+﻿using Shuttle.Core.Contract;
 
 namespace Shuttle.Core.Specification;
 
-public class AsyncSpecification<T> : IAsyncSpecification<T>
+public class AsyncSpecification<T>(Func<T, Task<bool>> function) : IAsyncSpecification<T>
 {
-    private readonly Func<T, Task<bool>> _function;
-
-    public AsyncSpecification(Func<T, Task<bool>> function)
-    {
-        _function = function;
-    }
-
     public async Task<bool> IsSatisfiedByAsync(T candidate)
     {
-        return await _function.Invoke(candidate);
+        return await Guard.AgainstNull(function).Invoke(candidate);
     }
 }

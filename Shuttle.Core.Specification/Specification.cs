@@ -1,18 +1,11 @@
-﻿using System;
+﻿using Shuttle.Core.Contract;
 
 namespace Shuttle.Core.Specification;
 
-public class Specification<T> : ISpecification<T>
+public class Specification<T>(Func<T, bool> function) : ISpecification<T>
 {
-    private readonly Func<T, bool> _function;
-
-    public Specification(Func<T, bool> function)
-    {
-        _function = function;
-    }
-
     public bool IsSatisfiedBy(T candidate)
     {
-        return _function(candidate);
+        return Guard.AgainstNull(function)(candidate);
     }
 }
