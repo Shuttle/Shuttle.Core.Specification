@@ -3,5 +3,5 @@
     <File Path="LICENSE" />
     <File Path="README.md" />
   </Folder>
-  <Project Path="Shuttle.Core.Specification/Shuttle.Core.Specification.csproj" />
+  <Project Path="Shuttle.Specification/Shuttle.Specification.csproj" />
 </Solution>

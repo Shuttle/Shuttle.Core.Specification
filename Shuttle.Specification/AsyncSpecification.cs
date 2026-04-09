@@ -1,6 +1,6 @@
-﻿using Shuttle.Core.Contract;
+﻿using Shuttle.Contract;
 
-namespace Shuttle.Core.Specification;
+namespace Shuttle.Specification;
 
 public class AsyncSpecification<T>(Func<T, Task<bool>> function) : IAsyncSpecification<T>
 {

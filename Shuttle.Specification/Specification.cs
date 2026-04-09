@@ -1,6 +1,6 @@
-﻿using Shuttle.Core.Contract;
+﻿using Shuttle.Contract;
 
-namespace Shuttle.Core.Specification;
+namespace Shuttle.Specification;
 
 public class Specification<T>(Func<T, bool> function) : ISpecification<T>
 {

@@ -1,4 +1,4 @@
-﻿namespace Shuttle.Core.Specification;
+﻿namespace Shuttle.Specification;
 
 public interface ISpecification<in T>
 {
