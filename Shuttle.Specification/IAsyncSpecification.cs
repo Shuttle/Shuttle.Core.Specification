@@ -1,6 +1,4 @@
-﻿using System.Threading.Tasks;
-
-namespace Shuttle.Core.Specification;
+﻿namespace Shuttle.Specification;
 
 public interface IAsyncSpecification<in T>
 {
